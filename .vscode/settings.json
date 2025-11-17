@@ -1,0 +1,18 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "database": "${workspaceFolder:sqlite_coding_challenge 2}/challenge.sql",
+            "name": "SQLite Challenge",
+            "group": "Challenge 1"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "SQLITE CHALLENGE",
+            "group": "CHALLENGE 1",
+            "database": "${workspaceFolder:sqlite_coding_challenge 2}/bais_sqlite_lab.db"
+        }
+    ]
+}
